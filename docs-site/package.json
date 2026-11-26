@@ -11,7 +11,7 @@
     "prebuild": "bun run sync",
     "build": "astro build",
     "build:playground": "node scripts/build-playground.mjs",
-    "build:full": "astro build && node scripts/build-playground.mjs",
+    "build:full": "bun run build && node scripts/build-playground.mjs",
     "preview": "astro preview"
   },
   "devDependencies": {
